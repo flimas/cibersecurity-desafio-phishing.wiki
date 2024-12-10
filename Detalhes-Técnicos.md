@@ -59,7 +59,8 @@ Neste experimento, ele é configurado para simular um cenário de phishing em um
 <li>Implicações Éticas e Legais:</li>
 <ul>
 <li>Fora de ambientes controlados e educativos, o uso desta ferramenta pode violar leis de segurança cibernética e privacidade.</li>
-
+</ul>
+</ol>
 ### Conclusão
 
 ***
